@@ -2,7 +2,7 @@
 
 Football in the browser. Demo match: Barcelona vs Real Madrid, 2026-27 squads.
 
-Play it at https://ashwin.top/Total-Football/
+Play it at https://ashwin.top/total-football/
 
 - Full 11 v 11 matches with fouls, offsides, set pieces, halves and goal replays.
 - Ball physics with drag, spin, bounces, posts and nets.
