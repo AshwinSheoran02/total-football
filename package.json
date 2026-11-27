@@ -1,0 +1,16 @@
+{
+  "name": "total-football",
+  "version": "1.0.0",
+  "description": "Browser football game built with three.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "build:readable": "node build-readable.mjs",
+    "sim": "node test/sim.mjs 4"
+  },
+  "dependencies": {
+    "esbuild": "^0.24.0",
+    "three": "^0.170.0"
+  }
+}
